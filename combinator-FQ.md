@@ -4,6 +4,10 @@
 
 Script identifies adjacent contigs in order to facilitate further scaffolding.
 
+It calculates LQ-coefficient, defined as follows:
+
+![](LQ_definition.png)
+
 Pair of contigs are considered adjacent if terminus (start/end/reverse-complement start/reverse-complement end) of one of them overlaps with terminus of another one.
 
 Length of overlap is further referred to as *k*.
@@ -19,6 +23,7 @@ Script generates output table `combinator_output_FQ.tsv` of following format:
 1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     S=E(NODE_22)  E=S(NODE_26)
 ...
 ```
+
 
 ### Options
 
