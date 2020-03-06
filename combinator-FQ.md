@@ -8,9 +8,11 @@ It calculates LQ-coefficient, defined as follows:
 
 ![](LQ_definition.png)
 
-Pair of contigs are considered adjacent if terminus (start/end/reverse-complement start/reverse-complement end) of one of them overlaps with terminus of another one.
+Length of overlap is further referred to as *k*. *k-start* (*k-end*) denotes contig start (end) of length *k*.
 
-Length of overlap is further referred to as *k*.
+Ends of contigs are considered adjacent in following situations:
+
+![](adjacent_contigs.png)
 
 Format of input: multi-fasta file containing contigs.
 
@@ -20,9 +22,11 @@ Script generates output table `combinator_output_FQ.tsv` of following format:
 
 ```
 #  Contig name  Length  Coverage  GC(%)  Multiplicity  Annotation  Start         End
-1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     S=E(NODE_22)  E=S(NODE_26)
+1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     S=E(NODE_22)  E=rc_E(NODE_26)
 ...
 ```
+In the section above, `S=E(NODE_22)` means that k-start (`S`) of contig `NODE_1...` is identical to k-end (`E`) of contig `NODE_22`.
+And `E=rc_E(NODE_26)` means that k-end of contig `NODE_1...` is identical to reverse complement (`rc_`) k-end of contig `NODE_26`.
 
 
 ### Options
@@ -38,7 +42,8 @@ Script generates output table `combinator_output_FQ.tsv` of following format:
 -a (--maxk): maximum k (in b.p.) to consider.
   Integer >0; Default is 127 b.p.
 
--k (--k-mer-len): exact k (in b.p.). If specified, '-i' and '-a' options are ignored.
+-k (--k-mer-len): exact k (in b.p.).
+  If specified, '-i' and '-a' options are ignored.
   Integer >0; Disabled by default;
 
 -p (--prefix): prefix of input output file.
