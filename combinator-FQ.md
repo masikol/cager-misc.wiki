@@ -8,7 +8,7 @@ It calculates LQ-coefficient, defined as follows:
 
 ![](LQ_definition.png)
 
-Length of overlap is further referred to as *k*. *k-start* (*k-end*) denotes contig start (end) of length *k*.
+Length of overlap is further referred to as *k*. *k-start* (*k-end*) denotes contig's prefix (suffix) of length *k*.
 
 Ends of contigs are considered adjacent in following situations:
 
@@ -22,11 +22,14 @@ Script generates output table `combinator_output_FQ.tsv` of following format:
 
 ```
 #  Contig name  Length  Coverage  GC(%)  Multiplicity  Annotation  Start         End
-1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     S=E(NODE_22)  E=rc_E(NODE_26)
+1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     [S=E(NODE_22); ovl=127]  [E=rc_E(NODE_26); ovl=99]
 ...
 ```
-In the section above, `S=E(NODE_22)` means that k-start (`S`) of contig `NODE_1...` is identical to k-end (`E`) of contig `NODE_22`.
-And `E=rc_E(NODE_26)` means that k-end of contig `NODE_1...` is identical to reverse complement (`rc_`) k-end of contig `NODE_26`.
+In the section above:
+
+- `[S=E(NODE_22); ovl=127]` means that k-start (`S`) of contig `NODE_1...` is identical to k-end (`E`) of contig `NODE_22`, where k is equal to 127 (`ovl=127`).
+
+- `[E=rc_E(NODE_26); ovl=99]` means that k-end of contig `NODE_1...` is identical to reverse complement (`rc_`) k-end of contig `NODE_26`, where k is equal to 99 (`ovl=99`).
 
 
 ### Options
