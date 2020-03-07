@@ -18,7 +18,23 @@ Format of input: multi-fasta file containing contigs.
 
 Script supports contigs assembled by SPAdes and A5.
 
-Script generates output table `combinator_output_FQ.tsv` of following format:
+### Explanation of output files
+
+Script generates 3 output files:
+
+  1) Table containing information about contigs adjecency:
+
+    <prefix>_combinator_adjacent_contigs.tsv
+
+  2) File, in which all matchings (not only adjacency-associated) are listed
+
+    <prefix>_combinator_full_matching_log.txt
+
+  3) Brief summary:
+
+    <prefix>_combinator_summary.txt
+
+Format of table `<prefix>_combinator_adjacent_contigs.tsv` is following:
 
 ```
 #  Contig name  Length  Coverage  GC(%)  Multiplicity  Annotation  Start         End
@@ -49,8 +65,9 @@ In the section above:
   If specified, '-i' and '-a' options are ignored.
   Integer >0; Disabled by default;
 
--p (--prefix): prefix of input output file.
-  Disabled by default;
+-p (--prefix): prefix of output file.
+  By default they are named according to name of input file,
+  e.g., "contigs_combinartor_summary.txt" etc. for 'contigs.fasta';
 ```
 
 ### Examples
