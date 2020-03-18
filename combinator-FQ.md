@@ -26,6 +26,14 @@ Script generates 3 output files:
 
     <prefix>_combinator_adjacent_contigs.tsv
 
+Format of table is following:
+
+```
+#  Contig name  Length  Coverage  GC(%)  Multiplicity  Annotation  Start         End
+1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     [S=E(NODE_22); ovl=127]  [E=rc_E(NODE_26); ovl=99]
+...
+```
+
   2) File, in which all matchings (not only adjacency-associated) are listed
 
     <prefix>_combinator_full_matching_log.txt
@@ -34,13 +42,7 @@ Script generates 3 output files:
 
     <prefix>_combinator_summary.txt
 
-Format of table `<prefix>_combinator_adjacent_contigs.tsv` is following:
 
-```
-#  Contig name  Length  Coverage  GC(%)  Multiplicity  Annotation  Start         End
-1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     [S=E(NODE_22); ovl=127]  [E=rc_E(NODE_26); ovl=99]
-...
-```
 In the section above:
 
 - `[S=E(NODE_22); ovl=127]` means that k-start (`S`) of contig `NODE_1...` is identical to k-end (`E`) of contig `NODE_22`, where k is equal to 127 (`ovl=127`).
@@ -56,14 +58,14 @@ In the section above:
 -v (--version): print version;
 
 -i (--mink): minimum k (in b.p.) to consider.
-  Integer >0; Default if 21 b.p.
+  Value: integer > 0; Default if 21 b.p.
 
 -a (--maxk): maximum k (in b.p.) to consider.
-  Integer >0; Default is 127 b.p.
+  Value: integer > 0; Default is 127 b.p.
 
 -k (--k-mer-len): exact k (in b.p.).
   If specified, '-i' and '-a' options are ignored.
-  Integer >0; Disabled by default;
+  Value: integer > 0; Option is disabled by default;
 
 -p (--prefix): prefix of output file.
   By default they are named according to name of input file,
@@ -91,6 +93,6 @@ If, e.g., file  `contigs.fasta` is in working directory, combinator will print t
 ```
 File 'contigs.fasta' is found and will be processed.
 Press ENTER to process this file,
-or enter 'h' to see help massage,
+or enter 'h' to see help message,
 or enter 'q' to quit:>> 
 ```
