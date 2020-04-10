@@ -16,6 +16,10 @@ Ends of contigs are considered adjacent in following situations:
 
 Format of input: multi-fasta file containing contigs.
 
+combinator-FQ calculates expected length of the genome as follows:
+
+![](exp_genome_len.png)
+
 Script supports contigs assembled by SPAdes and A5.
 
 ### Explanation of output files
