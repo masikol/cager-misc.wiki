@@ -4,6 +4,10 @@
 
 Script identifies adjacent contigs in order to facilitate further scaffolding.
 
+Format of input: multi-fasta file containing contigs.
+
+Script supports contigs assembled by SPAdes and A5.
+
 It calculates LQ-coefficient, defined as follows:
 
 ![](LQ_definition.png)
@@ -14,13 +18,9 @@ Ends of contigs are considered adjacent in following situations:
 
 ![](adjacent_contigs.png)
 
-Format of input: multi-fasta file containing contigs.
-
 combinator-FQ calculates expected length of the genome as follows:
 
 ![](exp_genome_len.png)
-
-Script supports contigs assembled by SPAdes and A5.
 
 ### Explanation of output files
 
