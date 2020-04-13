@@ -5,3 +5,4 @@ Here you can find miscellaneous computational tools from [Laboratory](http://mbi
 List of tools:
 - [combinator-FQ](https://www.github.com/masikol/cager-misc/wiki/combinator-FQ): script identifies adjecent contigs and calculates summary including LQ-coefficient;
 - [fasta_GC-content](https://www.github.com/masikol/cager-misc/wiki/fasta-GC-content): script calculated GC content of each sequence in fasta file(s);
+- [mean_qual](https://www.github.com/masikol/cager-misc/wiki/mean-qual): script calculates mean quality of reads in fastq file(s);

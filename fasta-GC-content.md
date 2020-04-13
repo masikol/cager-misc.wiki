@@ -22,8 +22,6 @@ In ouput files, GC-content and length of each sequence is written, as well as su
 
 -v (--version): print version;
 
--q (--quiet): do not print anything to console while working.
-
 ```
 
 ### Examples
