@@ -1,0 +1,30 @@
+## dna_summary
+
+### Description
+
+Script collects basic information (length, coverage, GC-content) from `.dna` SPAdes contigs in `contigs/`.
+
+Script saves it's result in in file `dna_summary.txt` in tab-separated format.
+
+Coverage can be extracted if file is named as SPAdes contig:
+
+`NODE_1_length_61704_cov_114.517.dna`
+
+
+### Options
+
+```
+-h (--help): print help message;
+
+-v (--version): print version;
+
+```
+
+### Usage
+
+Just run it in directory, where folder `contigs/` is located
+
+
+```
+python3 dna_summary.py
+```
