@@ -2,7 +2,7 @@
 
 ### Description
 
-Script calculates mean quality of reads in fastq file(s) (`*.fasta(.gz)` or `*.fa(.gz)`).
+Script calculates mean quality of reads in fastq file(s) (`*.fastq(.gz)` or `*.fq(.gz)`).
 
 
 ### Explanation of output file
