@@ -1,0 +1,32 @@
+## combinator-FQ
+
+### Description
+
+This script finds N most frequently occuring subsequenсes of given length for each sequence in FASTA file.
+
+Format of input: `*.fasta(.gz)` or `*.fa(.gz)` file and length of query subsequence.
+
+
+### Options
+
+```
+-h (--help): print help message;
+
+-v (--version): print version;
+
+-l (--query-length): length of subsequence to search;
+
+-s (--subject): input FASTA file;
+
+-N (--num-top-occur): number of top the highest frequencies to show in output.
+   Default value is 1 (i.e. show only the most frequently occuring subsequences)
+
+```
+
+### Usage
+
+Find the 3 the most abundant subsequences of length 16 for each sequence in file `my_favourite_genome.fasta.gz`:
+
+```
+python3 most-freq-subseq.py -l 16 -s my_favourite_genome.fasta.gz -N 3
+```
