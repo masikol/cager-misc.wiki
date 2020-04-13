@@ -1,4 +1,4 @@
-## combinator-FQ
+## most-freq-subseq
 
 ### Description
 
