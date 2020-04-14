@@ -4,8 +4,17 @@
 
 Script packs all "[SPAdes](http://cab.spbu.ru/software/spades/)-like" .dna files in `contigs` directory to single multi-fasta file 'packed_dna.fasta'.
 
-"SPAdes-like" means that name of file if of following format:
+"SPAdes-like" means that name of file is of following format:
   NODE_1_length_61704_cov_114.517.dna
+
+### Options
+
+```
+-h (--help): print help message;
+
+-v (--version): print version;
+
+```
 
 ### Usage:
 
