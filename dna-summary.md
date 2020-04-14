@@ -2,7 +2,7 @@
 
 ### Description
 
-Script collects basic information (length, coverage, GC-content) from `.dna` SPAdes contigs in `contigs/`.
+Script collects basic information (length, coverage, GC-content) from `.dna` [SPAdes](http://cab.spbu.ru/software/spades/) contigs in `contigs/`.
 
 Script saves it's result in in file `dna-summary.txt` in tab-separated format.
 

@@ -1,0 +1,16 @@
+## packer-dna-to-fasta
+
+### Description
+
+Script packs all "[SPAdes](http://cab.spbu.ru/software/spades/)-like" .dna files in `contigs` directory to single multi-fasta file 'packed_dna.fasta'.
+
+"SPAdes-like" means that name of file if of following format:
+  NODE_1_length_61704_cov_114.517.dna
+
+### Usage:
+
+Just run it in directory, where folder `contigs` is located
+
+```
+python3 packer-dna-to-fasta.py
+```
