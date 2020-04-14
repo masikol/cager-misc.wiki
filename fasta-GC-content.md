@@ -1,4 +1,4 @@
-## fasta_GC-content
+## fasta-GC-content
 
 ### Description
 
@@ -29,11 +29,11 @@ In ouput files, GC-content and length of each sequence is written, as well as su
 Following command will process files `some_file.fasta` and `another_file.fa.gz`:
 
 ```
-python3 fasta_GC-content.py some_file.fasta another_file.fa.gz
+python3 fasta-GC-content.py some_file.fasta another_file.fa.gz
 ```
 
 Following command will process all `*.fasta(.gz)` and `*.fa(.gz)` files in the working directory:
 
 ```
-python3 fasta_GC-content.py
+python3 fasta-GC-content.py
 ```

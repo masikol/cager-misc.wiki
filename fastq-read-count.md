@@ -1,10 +1,10 @@
-## mean_qual
+## mean-qual
 
 ### Description
 
 Script counts amount of reads in `*.fastq(.gz)` or `*.fq(.gz)` file(s).
 
-Script writes it's output to file `fastq_read_count_result.tsv` if tab-separated format.
+Script writes it's output to file `fastq-read-count_result.tsv` if tab-separated format.
 
 ### Options
 
@@ -18,11 +18,11 @@ Script writes it's output to file `fastq_read_count_result.tsv` if tab-separated
 ### Usage
 
 ```
-python3 fastq_read_count.py first.fastq second.fastq.gz third.fq.gz
+python3 fastq-read-count.py first.fastq second.fastq.gz third.fq.gz
 ```
 
 Following command will process all `*.fastq(.gz)` and `*.fq(.gz)` files in the working directory:
 
 ```
-python3 fastq_read_count.py
+python3 fastq-read-count.py
 ```
