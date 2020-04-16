@@ -2,7 +2,7 @@
 
 ### Description
 
-Script counts amount of reads in `*.fastq(.gz)` or `*.fq(.gz)` file(s).
+Script counts amount of reads and bases in `*.fastq(.gz)` or `*.fq(.gz)` file(s).
 
 Script writes it's output to file `fastq-read-count_result.tsv` if tab-separated format.
 
