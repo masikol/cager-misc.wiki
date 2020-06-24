@@ -8,7 +8,7 @@ The script is designed for automatic picking up sequencing barcodes.
 
 "pub.R" uses `pam` algorithm (from `cluster` R package) to cluster barcodes and select ones that are the most dissimilar from others.
 
-After picking up barcodes, it checks color ballance: i.e. checks if there will not be all the same laser/LED "shining" during one sequencing cycle. See [this page](https://international.neb.com/protocols/2016/03/23/index-pooling-guidelines-neb-e6609) for details about color ballance.
+After picking up barcodes, it checks color balance: i.e. checks if there will not be all the same laser/LED "shining" during one sequencing cycle. See [this page](https://international.neb.com/protocols/2016/03/23/index-pooling-guidelines-neb-e6609) for details about color balance.
 
 ### Usage
 
