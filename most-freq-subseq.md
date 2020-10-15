@@ -6,6 +6,9 @@ This script finds N most frequently occuring subsequenсes of given length for e
 
 Format of input: `*.fasta(.gz)` or `*.fa(.gz)` file and length of query subsequence.
 
+### Dependencies
+
+The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
 
 ### Options
 

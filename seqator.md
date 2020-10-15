@@ -9,6 +9,10 @@ Script moves "[SPAdes](http://cab.spbu.ru/software/spades/)-like" `*.dna` files 
 NODE_1_length_61704_cov_114.517.dna
 ```
 
+### Dependencies
+
+The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
+
 ### Options
 
 ```

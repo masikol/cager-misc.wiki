@@ -9,6 +9,10 @@ In the end, script prints summary:
 1. Total length of sequences processed.
 2. Min, max and mean coverage (if SPAdes assembly file is processed).
 
+### Dependencies
+
+The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
+
 ### Explanation of output files
 
 Each input file corresponds to single output file.

@@ -4,6 +4,9 @@
 
 Script calculates mean quality of reads in fastq file(s) (`*.fastq(.gz)` or `*.fq(.gz)`).
 
+### Dependencies
+
+The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
 
 ### Explanation of output file
 

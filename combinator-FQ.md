@@ -22,6 +22,10 @@ combinator-FQ calculates expected length of the genome as follows:
 
 ![](exp_genome_len.png)
 
+### Dependencies
+
+The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
+
 ### Explanation of output files
 
 Script generates 3 output files:

@@ -10,6 +10,10 @@ The script is designed for automatic picking up sequencing barcodes.
 
 After picking up barcodes, it checks color balance: i.e. checks if there will not be all the same laser/LED "shining" during one sequencing cycle. See [this page](https://international.neb.com/protocols/2016/03/23/index-pooling-guidelines-neb-e6609) for details about color balance.
 
+### Dependencies
+
+The script is written in R, so you need [R](https://www.r-project.org/) interpreter to use it.
+
 ### Usage
 
 ```
