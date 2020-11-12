@@ -49,8 +49,9 @@ You can also pass number of threads with `-t` option to align your reads in para
 
 
 ### Example
-
+```
 ./kromsatel.py corona_reads.fastq -d fragments-db/nCoV-2019_ref-fragments.fasta
+```
 
 ### Output file
 
