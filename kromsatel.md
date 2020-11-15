@@ -2,7 +2,17 @@
 
 ### Description
 
-Script cleans misamplified SARS-Cov-2 reads.
+A script for preprocessing raw reads obtained using [ARTIC's protocol](https://artic.network/ncov-2019) for sequencing SARS-CoV-2 genome. Here, "preprocessing" stands for splitting concatemer reads into consistent fragments according to primer scheme described in the [protocol](https://artic.network/ncov-2019).
+
+Brief description of the algorithm:
+
+1. Align given read against amplicons using `blastn` program from BLAST+ toolkit (discontiguous megablast is used).
+
+2. Extract alignments, which:
+    - Do start and/or end at 5'- and/or 3'-terminus of any amplicon (major amplicons are preferred).
+    - Do not overlap within the read.
+
+3. Split the read into these aligned non-overlapping fragments.
 
 ### Dependencies
 
@@ -19,8 +29,6 @@ Script cleans misamplified SARS-Cov-2 reads.
    - Linux: download tarball, unpack it and add `bin/` directory from unpacked tree to `PATH` variable.
      (this should also work for macOS)
 
-   - Windows: download `.exe` executable, run it and follow installation. Do not forget to add "BLAST+" to `PATH` during installation (you will see corresponding checkbox at one of installation steps). It is a trap with BLAST+ 2.10.0 on Windows, we recommend to use BLAST+ 2.9.0 (see [Using on Windows](https://www.github.com/masikol/barapost/wiki/Using-on-Windows)) for details.
-
    "kromsatel" has been tested on Linux with BLAST+ version 2.10.1+.
 
 3. Following Python packages:
@@ -32,17 +40,17 @@ Script cleans misamplified SARS-Cov-2 reads.
 
 ### Creating database
 
-To create database of SARS-Cov-2 fragments, do the following:
+To create database of SARS-Cov-2 amplicons, do the following:
 
 ```
-cd fragments-db
-makeblastdb -in nCoV-2019_ref-fragments.fasta -dbtype nucl -parse_seqids
+cd amplicons-db
+makeblastdb -in nCoV-2019_amplicons.fasta -dbtype nucl -parse_seqids
 ```
 
 ### Usage
 
 ```
-./kromsatel.py <YOUR_READS> -d fragments-db/nCoV-2019_ref-fragments.fasta
+./kromsatel.py <YOUR_READS> -d amplicons-db/nCoV-2019_amplicons.fasta 
 ```
 
 You can also pass number of threads with `-t` option to align your reads in parallel. Further "cleaning" is still not paralleled :(.
@@ -50,7 +58,7 @@ You can also pass number of threads with `-t` option to align your reads in para
 
 ### Example
 ```
-./kromsatel.py corona_reads.fastq -d fragments-db/nCoV-2019_ref-fragments.fasta
+./kromsatel.py corona_reads.fastq -d amplicons-db/nCoV-2019_amplicons.fasta 
 ```
 
 ### Output file
