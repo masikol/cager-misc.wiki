@@ -63,4 +63,4 @@ You can also pass number of threads with `-t` option to align your reads in para
 
 ### Output file
 
-For the example above, output file will have name `cleaned_corona_reads.fastq` and will be located is the same directory as `corona_reads.fastq`.
+For the example above, output file will have name `corona_reads_cleaned.fastq` and will be located is the same directory as `corona_reads.fastq`.
