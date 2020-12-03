@@ -75,6 +75,9 @@ In the section above:
   If specified, '-i' and '-a' options are ignored.
   Value: integer > 0; Option is disabled by default;
 
+-o (--outdir): output directory;
+  Default value: 'combinator-result'
+
 -p (--prefix): prefix of output file.
   By default they are named according to name of input file,
   e.g., "contigs_combinartor_summary.txt" etc. for 'contigs.fasta';
@@ -83,17 +86,17 @@ In the section above:
 ### Examples
 
 ```
-  ./combinator-FQ.py contigs.fasta -k 127
+  ./combinator-FQ.py contigs.fasta -k 127 -o my_outdir
 ```
 
 ```
-  ./combinator-FQ.py another_contigs.fa -i 25 -a 300 -p another_contigs
+  ./combinator-FQ.py another_contigs.fa -i 25 -a 300 -p another_contigs -o my_outdir
 ```
 
 If input file is omitted in command, combinator will search for (in alphabetical order) fasta file in working directory and ask for confirmation to process it:
 
 ```
-  ./combinator-FQ.py -i 25 -a 300
+  ./combinator-FQ.py -i 25 -a 300  -o my_outdir
 ```
 
 If, e.g., file  `contigs.fasta` is in working directory, combinator will print this:
