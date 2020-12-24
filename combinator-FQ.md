@@ -30,7 +30,7 @@ The script is written in Python, so you need Python interpreter (version 3.X) to
 
 Script generates 3 output files:
 
-  1) Table containing information about contigs adjecency:
+#### 1) Table containing information about contigs adjecency:
 
     <prefix>_combinator_adjacent_contigs.tsv
 
@@ -41,22 +41,19 @@ Format of table is following:
 1  NODE_1...    304356  93.7155   34.12  1.2           [empty]     [S=E(NODE_22); ovl=127]  [E=rc_E(NODE_26); ovl=99]
 ...
 ```
+Explanation of "Start" and "End" columns:
 
-  2) File, in which all matchings (not only adjacency-associated) are listed
+- `[S=E(NODE_22); ovl=127]` means that k-start (`S`) of contig `NODE_1...` is identical to k-end (`E`) of contig `NODE_22`, and overlap length is 127 (`ovl=127`).
+
+- `[E=rc_E(NODE_26); ovl=99]` means that k-end of contig `NODE_1...` is identical to reverse complement (`rc_`) k-end of contig `NODE_26`, and overlap length is 99 (`ovl=99`).
+
+#### 2) File, in which all matchings (not only adjacency-associated) are listed:
 
     <prefix>_combinator_full_matching_log.txt
 
-  3) Brief summary:
+#### 3) Brief summary:
 
     <prefix>_combinator_summary.txt
-
-
-In the section above:
-
-- `[S=E(NODE_22); ovl=127]` means that k-start (`S`) of contig `NODE_1...` is identical to k-end (`E`) of contig `NODE_22`, where k is equal to 127 (`ovl=127`).
-
-- `[E=rc_E(NODE_26); ovl=99]` means that k-end of contig `NODE_1...` is identical to reverse complement (`rc_`) k-end of contig `NODE_26`, where k is equal to 99 (`ovl=99`).
-
 
 ### Options
 
