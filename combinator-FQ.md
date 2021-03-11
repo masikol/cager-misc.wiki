@@ -30,7 +30,7 @@ The script is written in Python, so you need Python interpreter (version 3.X) to
 
 Script generates 3 output files:
 
-#### 1) Table containing information about contigs adjecency:
+#### 1) Table containing information about contigs adjacency:
 
     <prefix>_combinator_adjacent_contigs.tsv
 
