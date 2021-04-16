@@ -2,12 +2,14 @@
 
 ### Description
 
-Script moves "[SPAdes](http://cab.spbu.ru/software/spades/)-like" `*.dna` files with coverage less than specified one from `contigs/` directory to directory `cov_below_x/`.
+Script moves "[SPAdes](http://cab.spbu.ru/software/spades/)-like" `*.dna` files with coverage less than specified one from `./contigs/` directory to directory `./cov_below_x/`.
 
 "SPAdes-like" means that name of file is of following format:
 ```
 NODE_1_length_61704_cov_114.517.dna
 ```
+
+If directory `./contigs/` contains no "SPAdes-like" files, seqator.py takes them from directory `./contigs/DNA Files`.
 
 ### Dependencies
 
