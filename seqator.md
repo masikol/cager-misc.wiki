@@ -11,6 +11,8 @@ NODE_1_length_61704_cov_114.517.dna
 
 If directory `./contigs/` contains no "SPAdes-like" files, seqator.py takes them from directory `./contigs/DNA Files`.
 
+Moreover, seqator performs the same task on file `./contigs.fasta`, if it is located in the working directory. The script copies sequences having coverage below the threshold to a separate fasta file.
+
 ### Dependencies
 
 The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
