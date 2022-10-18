@@ -24,6 +24,9 @@ The script is written in Python, so you need Python interpreter (version 3.X) to
 -N (--num-top-occur): number of top the highest frequencies to show in output.
    Default value is 1 (i.e. show only the most frequently occuring subsequences)
 
+--both-strands -- count subsequences on both strands
+(default behaviour is to count only subsequences on positive strand).
+
 ```
 
 ### Usage
