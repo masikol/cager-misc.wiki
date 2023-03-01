@@ -1,6 +1,6 @@
 Welcome to the CAGER-misc wiki!
 
-Here you can find miscellaneous bioinformatic tools from [Laboratory](http://mbio.bas-net.by/cager/en/) "The **C**enter of **A**nalytical and **G**enetic **E**ngineering **R**esearch".
+Here you can find miscellaneous bioinformatic tools from [Laboratory](http://mbio.bas-net.by/cager/en/) “The **C**enter of **A**nalytical and **G**enetic **E**ngineering **R**esearch”.
 
 List of tools with links to manuals:
 - [pub](https://www.github.com/masikol/cager-misc/wiki/pub): a script for automatic picking up sequencing barcodes;
@@ -15,6 +15,6 @@ List of tools with links to manuals:
 - [find-seq](https://www.github.com/masikol/cager-misc/wiki/find-seq): the script finds fasta record(s) in `fasta` file by given sequence header;
 - [dna-summary](https://www.github.com/masikol/cager-misc/wiki/dna-summary): the script collects basic information from `.dna` [SPAdes](http://cab.spbu.ru/software/spades/) contigs in `contigs/` directory;
 - [packer-dna-to-fasta](https://www.github.com/masikol/cager-misc/wiki/packer-dna-to-fasta): the script packs `.dna` [SPAdes](http://cab.spbu.ru/software/spades/) contigs in 'contigs' directory to single multi-fasta file;
-- [seqator](https://www.github.com/masikol/cager-misc/wiki/seqator): the script moves `.dna` [SPAdes](http://cab.spbu.ru/software/spades/) contigs with coverage less than specified one from `contigs/` directory to directory `cov_below_x/`;
+- [seqator](https://www.github.com/masikol/cager-misc/wiki/seqator): This script performs binning. It bins sequences (in fasta format) and sequence-containing files which have SPAdes-like headers and file names, respectively. It filters sequences by length or by contig coverage;
 - combinator-FQ: genome assembly facilitation. This script is now moved to the separate repository: [https://github.com/masikol/combinator-FQ](https://github.com/masikol/combinator-FQ);
 - kromsatel: a tool for splitting chimeric nanopore amplicon reads. This script is now moved to the separate repository: [https://github.com/masikol/kromsatel](https://github.com/masikol/kromsatel);
