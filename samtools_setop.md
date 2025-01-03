@@ -7,13 +7,14 @@ The script performs set operations (intersection, union, difference) on read IDs
 ### Dependencies
 
 - The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
-- samtools. Tested on samtools 1.12.
+- samtools. Tested on samtools 1.21.
 
 ## Usage:
 ```bash
 python3 samtools_setop.py \
     [-f FLAG] [-F FLAG] \
-    <BAM> <RNAME> <POS_1> <SET_OPERATION> <POS_2>
+    <BAM> <RNAME> \
+    <POS_1> <SET_OPERATION> <POS_2>
 ```
 ### Options:
 ```
