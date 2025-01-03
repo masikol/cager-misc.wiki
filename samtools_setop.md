@@ -2,11 +2,12 @@
 
 ### Descrition
 
-The script performs set operations (intersection, unuin, difference) on read IDs that are mapped to different reference positions.
+The script performs set operations (intersection, union, difference) on read IDs that are mapped to different reference positions.
 
 ### Dependencies
 
-- samtools
+- The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
+- samtools. Tested on samtools 1.12.
 
 ## Usage:
 ```bash
@@ -27,9 +28,9 @@ python3 samtools_setop.py \
 
 Allowed SET_OPERATION values:
 
-- `I`': Intersection.
-- `D`': Difference.
-- `U`': Union.
+- `I`: Intersection. Use it to list read IDs mapped to `POS_1` and `POS_2`.
+- `D`: Difference. Use it to list read IDs mapped to `POS_1` but not to `POS_2`.
+- `U`: Union. Use it to list read IDs mapped to `POS_1` or `POS_2`.
 
 ### Examples:
 

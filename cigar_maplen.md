@@ -15,7 +15,7 @@ Output:
 
 ### Depencencies
 
-The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/)
+The script is written in Python, so you need Python interpreter (version 3.X) to use it. [Here you can download Python](https://www.python.org/downloads/).
 
 ### Usage
 
